@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I am Nandini , I am currently pursuing Computer Science(Heath Informatics) from VIT Bhopal University.<br><br> I’m currently learning JAVA,Python.<br>
+Hi, I am Nandini , I am currently pursuing Btech Computer Science(Heath Informatics) from VIT Bhopal University.<br><br> I’m currently learning JAVA,Python.<br>
 
 
 # 💻 Tech Stack:
